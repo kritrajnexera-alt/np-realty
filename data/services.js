@@ -1,0 +1,68 @@
+export const services = [
+  {
+    id: "residential",
+    title: "Residential",
+    slug: "residential",
+    subtitle: "Apna Ghar, Apni Pehchan",
+    tagline: "Bharuch mein ghar dhundhna ab hua aasan",
+    description: "Whether you're looking for a cozy 1 BHK flat or a sprawling 4 BHK villa, NP Realty helps you find the perfect home in Bharuch and surrounding areas. We understand that buying a home is one of the biggest decisions of your life, and we're here to make it simple, transparent, and stress-free.",
+    benefits: [
+      "Wide selection of flats, row houses, and independent houses",
+      "Budget-friendly options from ₹25 Lakhs to ₹2 Cr+",
+      "Assistance with home loan processing and documentation",
+      "Legal verification and title clearance included",
+      "Site visit coordination at your convenience",
+    ],
+    areas: ["Bharuch City", "Zadeshwar", "Ankleshwar", "Dahej"],
+  },
+  {
+    id: "commercial-retail",
+    title: "Commercial & Retail",
+    slug: "commercial-retail",
+    subtitle: "Apna Business, Sahi Jagah",
+    tagline: "Retail space, office ya showroom — sahi jagah chuniye",
+    description: "Location is everything for your business. NP Realty specializes in commercial and retail properties across Bharuch's prime business districts. From high-footfall retail shops in GIDC to professional office spaces in the city center, we find spaces that help your business grow.",
+    benefits: [
+      "Prime retail locations with high visibility and footfall",
+      "Office spaces for startups, SMEs, and corporate branches",
+      "Lease negotiation and rental agreement assistance",
+      "Commercial property legal due diligence",
+      "Market research and footfall analysis included",
+    ],
+    areas: ["GIDC Bharuch", "Bharuch City Center", "Zadeshwar Commercial Hub", "Ankleshwar"],
+  },
+  {
+    id: "industrial",
+    title: "Industrial",
+    slug: "industrial",
+    subtitle: "Industry Ke Liye Zameen, Aapki Shart Par",
+    tagline: "GIDC plots, warehouses aur factories — hum dilate hain",
+    description: "The Bharuch-GIDC belt is Gujarat's industrial backbone. NP Realty has deep expertise in industrial properties across the region — from chemical plants in Ankleshwar to warehouses in Dahej. We help industrialists find the perfect land or built-up space for their operations.",
+    benefits: [
+      "Industrial plots in GIDC Bharuch, Ankleshwar, and Dahej",
+      "Warehouses and godowns for rent or purchase",
+      "Factory sheds and production units",
+      "GIDC approval verification and compliance check",
+      "Utility connection assistance (power, water, gas)",
+    ],
+    areas: ["GIDC Bharuch", "Ankleshwar GIDC", "Dahej", "Vilayat"],
+  },
+  {
+    id: "land-agricultural",
+    title: "Land & Agricultural",
+    slug: "land-agricultural",
+    subtitle: "Zameen Ke Liye Bharosa, NP Realty Ka",
+    tagline: "Kheti ki zameen, farm house ya plot — humare saath sahi rahega",
+    description: "Agricultural and open land transactions require specialized knowledge of land records, revenue laws, and conversion regulations. NP Realty brings decades of local experience in agricultural land consultancy across Bharuch district. We ensure clear titles and hassle-free transactions.",
+    benefits: [
+      "Agricultural land for farming and horticulture",
+      "Farm houses and weekend getaway plots",
+      "Land use conversion assistance (agriculture to non-agriculture)",
+      "7/12 document verification and title search",
+      "NA and TP scheme guidance",
+    ],
+    areas: ["Bharuch Rural", "Ankleshwar", "Dahej", "Netrang", "Jhagadia"],
+  },
+]
+
+export default services

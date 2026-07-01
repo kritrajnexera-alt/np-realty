@@ -1,0 +1,68 @@
+export const locations = [
+  {
+    id: "bharuch-gidc",
+    slug: "bharuch-gidc",
+    name: "Bharuch GIDC",
+    subtitle: "Gujarat Ka Industrial Powerhouse",
+    description: "Bharuch GIDC is one of Gujarat's oldest and most established industrial estates, housing hundreds of chemical, pharmaceutical, and textile units. With excellent connectivity to NH 48 and proximity to Bharuch city, it remains a top choice for industrial investment.",
+    highlights: [
+      "Established industrial estate with all infrastructure",
+      "Close to NH 48 and Bharuch railway station",
+      "Mix of chemical, pharma, and engineering units",
+      "24/7 power supply and water treatment facilities",
+      "Ready-to-move plots and built-up factories available",
+    ],
+    propertyTypes: ["Industrial Plots", "Factory Sheds", "Warehouses", "Commercial Shops"],
+    mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.5!2d72.9!3d21.7!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDQyJzAwLjAiTiA3MsKwNTQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1",
+  },
+  {
+    id: "ankleshwar",
+    slug: "ankleshwar",
+    name: "Ankleshwar",
+    subtitle: "Rising Industrial & Residential Hub",
+    description: "Ankleshwar is a rapidly developing industrial and residential town, home to Asia's largest chemical industrial estate. Its strategic location between Surat and Bharuch makes it ideal for both business and living.",
+    highlights: [
+      "Asia's largest chemical industrial estate",
+      "Well-connected via NH 48 and railway station",
+      "Growing residential colonies and apartment complexes",
+      "Affordable property rates compared to Surat-Bharuch",
+      "Excellent social infrastructure — schools, hospitals, malls",
+    ],
+    propertyTypes: ["Industrial Plots", "Residential Flats", "Commercial Shops", "Agricultural Land"],
+    mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.5!2d72.9!3d21.7!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDQyJzAwLjAiTiA3MsKwNTQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1",
+  },
+  {
+    id: "dahej",
+    slug: "dahej",
+    name: "Dahej",
+    subtitle: "Gujarat's Emerging Port City",
+    description: "Dahej has transformed from a fishing village into a major industrial hub, driven by the Dahej port and the GIDC estate. It's home to large petrochemical, fertilizer, and chemical plants with growing real estate demand.",
+    highlights: [
+      "Major port city with Dahej Port and GIDC",
+      "Petrochemical and heavy industrial zone",
+      "Growing demand for residential and rental properties",
+      "New township developments with modern amenities",
+      "Excellent road connectivity via NH 48",
+    ],
+    propertyTypes: ["Industrial Plots", "Warehouses", "Residential Flats", "Commercial Spaces"],
+    mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.5!2d72.9!3d21.7!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDQyJzAwLjAiTiA3MsKwNTQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1",
+  },
+  {
+    id: "zadeshwar",
+    slug: "zadeshwar",
+    name: "Zadeshwar",
+    subtitle: "Bharuch's Preferred Residential Address",
+    description: "Zadeshwar has emerged as Bharuch's most sought-after residential locality, with wide roads, gated communities, and proximity to both Bharuch city and the GIDC belt. It offers a perfect blend of urban convenience and peaceful living.",
+    highlights: [
+      "Premium residential locality with gated communities",
+      "Close to Bharuch city and GIDC (10 min drive)",
+      "Wide roads, good drainage, and 24/7 water supply",
+      "Reputed schools, hospitals, and shopping centers nearby",
+      "Appreciating property values — great investment option",
+    ],
+    propertyTypes: ["Residential Flats", "Row Houses", "Independent Houses", "Commercial Shops"],
+    mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.5!2d72.9!3d21.7!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDQyJzAwLjAiTiA3MsKwNTQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1",
+  },
+]
+
+export default locations
